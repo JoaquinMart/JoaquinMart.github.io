@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Joaquín Martínez · Desarrollador Full Stack Python</title>
+  <meta name="description" content="Desarrollador Full Stack Python (Django, Flask, FastAPI). Sistemas de gestión en producción para comercios y un centro médico en La Plata, Argentina.">
+  <meta property="og:title" content="Joaquín Martínez · Desarrollador Full Stack Python">
+  <meta property="og:description" content="Sistemas de gestión que negocios reales usan todos los días.">
+  <meta property="og:image" content="img/espacio32-agenda.webp">
+  <meta property="og:type" content="website">
+  <script>
+    /* Tema antes de pintar, para que no haya destello. */
+    try { const t = localStorage.getItem("portafolio-tema"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}
+  </script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#proyectos" data-i18n="skip">Saltar a los proyectos</a>
+
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="brand" href="#inicio">Joaquín Martínez</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <button class="theme" type="button" aria-label="Cambiar a modo oscuro">
+        <svg class="theme__moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="theme__sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true" lang="es" title="Español">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+        <button type="button" data-lang="pt" aria-pressed="false" lang="pt" title="Português">PT</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero wrap">
+      <div class="hero__text">
+        <h1 class="hero__name">Joaquín Martínez</h1>
+        <p class="hero__role" data-i18n="hero.role2">Desarrollador Full Stack · Python</p>
+        <p class="hero__lead" data-i18n="hero.lead">Hago sistemas de gestión a medida para comercios y profesionales: turnos, stock, precios y cuentas corrientes, del relevamiento al servidor en producción.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#proyectos" data-i18n="hero.cta">Ver proyectos</a>
+          <a class="btn" href="cv/CV_Joaquin_Martinez_ES.pdf" data-cv download data-i18n="hero.cv">Descargar CV</a>
+        </div>
+      </div>
+      <figure class="hero__shot">
+        <div class="frame frame--main">
+          <img src="img/espacio32-agenda.webp" width="1440" height="900" fetchpriority="high"
+               alt="Agenda del día de Espacio 32: turnos por profesional y sala de espera" data-i18n-alt="hero.alt1">
+        </div>
+        <div class="frame frame--float">
+          <img src="img/cuentas-cuenta.webp" width="1440" height="900" loading="lazy"
+               alt="Cuenta corriente de un cliente con su saldo" data-i18n-alt="hero.alt2">
+        </div>
+      </figure>
+    </section>
+
+    <section class="facts wrap" aria-label="Resumen" data-reveal>
+      <dl>
+        <div><dt data-i18n="facts.k1">En uso</dt><dd data-i18n="facts.v1">Sistemas funcionando en un centro médico y en una distribuidora</dd></div>
+        <div><dt data-i18n="facts.k2">Tests</dt><dd data-i18n="facts.v2">Más de 250 tests automatizados en los sistemas que están en uso</dd></div>
+        <div><dt data-i18n="facts.k3">Deploy</dt><dd data-i18n="facts.v3">VPS propio con Linux, Nginx, Gunicorn, PostgreSQL y HTTPS</dd></div>
+      </dl>
+    </section>
+
+    <section id="proyectos" class="projects" aria-labelledby="proyectos-titulo">
+      <div class="wrap">
+        <h2 id="proyectos-titulo" class="section-title" data-reveal data-i18n="projects.title">Proyectos</h2>
+        <p class="section-lead" data-reveal data-i18n="projects.lead">Son sistemas a medida que hoy usan negocios reales. Por eso el código es privado y las capturas muestran datos de prueba. Si querés ver el código o una demo, te la muestro en una entrevista.</p>
+      </div>
+
+      <!-- Espacio 32 -->
+      <article class="project wrap" id="espacio32">
+        <header class="project__head" data-reveal>
+          <div>
+            <h3 class="project__title">Espacio 32</h3>
+            <p class="project__kind" data-i18n="p1.kind">Turnos y gestión para un centro médico</p>
+          </div>
+          <div class="project__meta">
+            <span class="status status--live" data-i18n="status.live">Online</span>
+            <a class="link-out" href="https://espacio32.duckdns.org/" target="_blank" rel="noopener" data-i18n="p1.link">Ver el sitio</a>
+          </div>
+        </header>
+        <div class="project__visual" data-reveal="img">
+          <div class="gallery">
+            <button class="shot shot--big" type="button" data-full="img/espacio32-agenda.webp">
+              <img src="img/espacio32-agenda.webp" width="1440" height="900" loading="lazy" alt="Agenda del día con estados de cada turno" data-i18n-alt="p1.a1">
+            </button>
+            <button class="shot" type="button" data-full="img/espacio32-portal.webp">
+              <img src="img/espacio32-portal.webp" width="1440" height="900" loading="lazy" alt="Portal público donde el paciente saca su turno" data-i18n-alt="p1.a2">
+            </button>
+            <button class="shot" type="button" data-full="img/espacio32-reportes.webp">
+              <img src="img/espacio32-reportes.webp" width="1440" height="900" loading="lazy" alt="Reportes de turnos por día y ocupación por médico" data-i18n-alt="p1.a3">
+            </button>
+          </div>
+          <ul class="stack" aria-label="Tecnologías">
+          <li>Python</li><li>Django</li><li>PostgreSQL</li><li>Tailwind CSS</li><li>JavaScript</li><li>Nginx</li><li>Gunicorn</li><li>Linux</li>
+        </ul>
+        </div>
+        <div class="project__body" data-reveal>
+          <p class="project__desc" data-i18n="p1.desc">Un centro médico de La Plata que alquila consultorios a profesionales independientes. Reemplacé la agenda en papel y las planillas sueltas por un sistema único para turnos, pacientes, cobros y alquileres, con un portal donde los pacientes sacan y cancelan su turno sin llamar.</p>
+          <ul class="project__list">
+            <li data-i18n="p1.h1">Portal de pacientes sin contraseña: se identifican con DNI y un código por email, pensado para gente mayor que reserva desde el celular.</li>
+            <li data-i18n="p1.h2">Roles de administración, recepción y médico, con un registro de actividad que no se puede editar ni borrar.</li>
+            <li data-i18n="p1.h3">Pantalla de sala de espera para TV, recordatorios automáticos por email y reportes de ocupación.</li>
+            <li data-i18n="p1.h4">Deploy propio en VPS con backups diarios, monitoreo y 157 tests automatizados.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Cuentas corrientes -->
+      <article class="project wrap" id="cuentas">
+        <header class="project__head" data-reveal>
+          <div>
+            <h3 class="project__title" data-i18n="p2.title">Cuentas corrientes</h3>
+            <p class="project__kind" data-i18n="p2.kind">Clientes, proveedores y saldos para una distribuidora mayorista</p>
+          </div>
+          <div class="project__meta">
+            <span class="status status--live" data-i18n="status.inuse">En uso</span>
+          </div>
+        </header>
+        <div class="project__visual" data-reveal="img">
+          <div class="gallery">
+            <button class="shot shot--big" type="button" data-full="img/cuentas-cuenta.webp">
+              <img src="img/cuentas-cuenta.webp" width="1440" height="900" loading="lazy" alt="Cuenta corriente de un cliente con saldo acumulado" data-i18n-alt="p2.a1">
+            </button>
+            <button class="shot" type="button" data-full="img/cuentas-deudores.webp">
+              <img src="img/cuentas-deudores.webp" width="1440" height="900" loading="lazy" alt="Listado de clientes deudores" data-i18n-alt="p2.a2">
+            </button>
+            <button class="shot" type="button" data-full="img/cuentas-remito.webp">
+              <img src="img/cuentas-remito.webp" width="1440" height="900" loading="lazy" alt="Detalle de un remito con sus productos" data-i18n-alt="p2.a3">
+            </button>
+          </div>
+          <ul class="stack" aria-label="Tecnologías">
+          <li>Python</li><li>Flask</li><li>MySQL</li><li>ReportLab</li><li>JavaScript</li><li>pytest</li><li data-i18n="p2.java">Java / JavaFX (v1)</li>
+        </ul>
+        </div>
+        <div class="project__body" data-reveal>
+          <p class="project__desc" data-i18n="p2.desc">Un sistema de cuentas corrientes para un negocio que le vende a otros comercios. Lo hice primero como programa de escritorio en Java y después lo migré a una aplicación web en Python que corre en la PC del local, sobre la misma base MySQL y sin perder un solo dato.</p>
+          <ul class="project__list">
+            <li data-i18n="p2.h1">Remitos, facturas, notas y pagos, con el saldo recalculado por fecha después de cada movimiento.</li>
+            <li data-i18n="p2.h2">Reportes en PDF: deudores, resumen por cliente y facturas por proveedor.</li>
+            <li data-i18n="p2.h3">Instalador de un clic para Windows que toma la configuración del programa anterior y hace backups diarios automáticos.</li>
+            <li data-i18n="p2.h4">Migración sin riesgo: nada destructivo sobre la base, respaldada por 95 tests automatizados.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Stock y precios -->
+      <article class="project wrap" id="stock">
+        <header class="project__head" data-reveal>
+          <div>
+            <h3 class="project__title" data-i18n="p3.title">Stock y listas de precios</h3>
+            <p class="project__kind" data-i18n="p3.kind">Catálogo, stock y precios para comercios con muchos proveedores</p>
+          </div>
+          <div class="project__meta">
+            <span class="status status--live" data-i18n="status.inuse">En uso</span>
+          </div>
+        </header>
+        <div class="project__visual" data-reveal="img">
+          <div class="gallery">
+            <button class="shot shot--big" type="button" data-full="img/stock-productos.webp">
+              <img src="img/stock-productos.webp" width="1440" height="900" loading="lazy" alt="Catálogo de productos con precio final según lista" data-i18n-alt="p3.a1">
+            </button>
+            <button class="shot" type="button" data-full="img/stock-estadisticas.webp">
+              <img src="img/stock-estadisticas.webp" width="1440" height="900" loading="lazy" alt="Estadísticas de ventas, compras, gastos y margen" data-i18n-alt="p3.a2">
+            </button>
+            <button class="shot" type="button" data-full="img/stock-movimientos.webp">
+              <img src="img/stock-movimientos.webp" width="1440" height="900" loading="lazy" alt="Historial de movimientos de stock" data-i18n-alt="p3.a3">
+            </button>
+          </div>
+          <ul class="stack" aria-label="Tecnologías">
+          <li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>SQLite</li><li>Jinja2</li><li>Tailwind CSS</li><li>openpyxl</li>
+        </ul>
+        </div>
+        <div class="project__body" data-reveal>
+          <p class="project__desc" data-i18n="p3.desc">Pensado para comercios que compran a muchos proveedores, cada uno con sus descuentos y sus listas, y que necesitan tener los precios al día sin hacer cuentas a mano. Incluye la migración de datos desde el sistema que se usaba antes.</p>
+          <ul class="project__list">
+            <li data-i18n="p3.h1">Precio final calculado solo para cada lista (efectivo, tarjeta, cantidad…) a partir del costo, los descuentos del proveedor y la cotización del dólar.</li>
+            <li data-i18n="p3.h2">Importación y actualización masiva de precios desde Excel.</li>
+            <li data-i18n="p3.h3">Presupuestos en PDF, movimientos de stock y cuentas corrientes de clientes y proveedores.</li>
+            <li data-i18n="p3.h4">Migración de datos desde el sistema anterior leyendo su volcado SQL.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Gestión comercial -->
+      <article class="project wrap" id="gestion">
+        <header class="project__head" data-reveal>
+          <div>
+            <h3 class="project__title" data-i18n="p4.title">Gestión comercial con TiendaNube</h3>
+            <p class="project__kind" data-i18n="p4.kind">Stock, ventas y finanzas para comercios que venden online</p>
+          </div>
+          <div class="project__meta">
+            <span class="status status--live" data-i18n="status.inuse">En uso</span>
+          </div>
+        </header>
+        <div class="project__visual" data-reveal="img">
+          <div class="gallery">
+            <button class="shot shot--big" type="button" data-full="img/gestion-tablero.webp">
+              <img src="img/gestion-tablero.webp" width="1440" height="900" loading="lazy" alt="Tablero con ventas, compras, cuentas y gráfico de 12 meses" data-i18n-alt="p4.a1">
+            </button>
+            <button class="shot" type="button" data-full="img/gestion-stock.webp">
+              <img src="img/gestion-stock.webp" width="1440" height="900" loading="lazy" alt="Stock por variante y depósito" data-i18n-alt="p4.a2">
+            </button>
+            <button class="shot" type="button" data-full="img/gestion-ventas.webp">
+              <img src="img/gestion-ventas.webp" width="1440" height="900" loading="lazy" alt="Ventas por canal con estado de cobro" data-i18n-alt="p4.a3">
+            </button>
+          </div>
+          <ul class="stack" aria-label="Tecnologías">
+          <li>Python</li><li>Django</li><li>PostgreSQL</li><li>Tailwind CSS</li><li>Chart.js</li><li>TiendaNube API</li>
+        </ul>
+        </div>
+        <div class="project__body" data-reveal>
+          <p class="project__desc" data-i18n="p4.desc">Un sistema de gestión para comercios que venden por TiendaNube, pensado como alternativa propia a los sistemas pagos por suscripción. Cubre la operación diaria del negocio y deja lista la conexión con la tienda online.</p>
+          <ul class="project__list">
+            <li data-i18n="p4.h1">Productos con variantes y varios depósitos, con alertas de stock mínimo.</li>
+            <li data-i18n="p4.h2">Ventas por canal, compras, gastos y cuentas a cobrar y a pagar.</li>
+            <li data-i18n="p4.h3">Tesorería en pesos y dólares: cajas, bancos y Mercado Pago.</li>
+            <li data-i18n="p4.h4">Integración con TiendaNube preparada: pedidos por webhooks y sincronización de stock por SKU.</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Gestor de inversiones -->
+      <article class="project wrap" id="inversiones">
+        <header class="project__head" data-reveal>
+          <div>
+            <h3 class="project__title" data-i18n="p6.title">Gestor de inversiones</h3>
+            <p class="project__kind" data-i18n="p6.kind">Carteras de acciones, CEDEARs y bonos con rendimiento en pesos y en dólares</p>
+          </div>
+          <div class="project__meta">
+            <span class="status status--live" data-i18n="status.inuse">En uso</span>
+          </div>
+        </header>
+        <div class="project__visual" data-reveal="img">
+          <div class="gallery">
+            <button class="shot shot--big" type="button" data-full="img/inversor-cartera.webp">
+              <img src="img/inversor-cartera.webp" width="1440" height="900" loading="lazy" alt="Cartera con totales, rendimiento y dólar MEP" data-i18n-alt="p6.a1">
+            </button>
+            <button class="shot" type="button" data-full="img/inversor-detalle.webp">
+              <img src="img/inversor-detalle.webp" width="1440" height="900" loading="lazy" alt="Operaciones de un activo" data-i18n-alt="p6.a2">
+            </button>
+            <button class="shot" type="button" data-full="img/inversor-oscuro.webp">
+              <img src="img/inversor-oscuro.webp" width="1440" height="900" loading="lazy" alt="La cartera en modo oscuro" data-i18n-alt="p6.a3">
+            </button>
+          </div>
+          <ul class="stack" aria-label="Tecnologías">
+            <li>Python</li><li>Flask</li><li>MySQL</li><li>Java</li><li>JavaFX</li><li>API REST</li><li>pytest</li>
+          </ul>
+        </div>
+        <div class="project__body" data-reveal>
+          <p class="project__desc" data-i18n="p6.desc">Lo hice como aplicación de escritorio en Java y JavaFX para seguir inversiones con cotizaciones en tiempo real, y lo uso a diario. Después lo migré a una aplicación web en Python, sobre la misma base MySQL y con las mismas reglas de cálculo.</p>
+          <ul class="project__list">
+            <li data-i18n="p6.h1">Rendimiento de cada activo en pesos y en dólares, usando el dólar MEP del día y el de cada compra.</li>
+            <li data-i18n="p6.h2">Compras y ventas en pesos o en dólares, con precio promedio y comisiones.</li>
+            <li data-i18n="p6.h3">Cotizaciones en paralelo desde la API de InvertirOnline, con modo demo para mostrarlo sin credenciales.</li>
+            <li data-i18n="p6.h4">Cálculos cubiertos por tests y verificados contra la versión de escritorio.</li>
+          </ul>
+        </div>
+      </article>
+
+    </section>
+
+    <section id="sobre-mi" class="about wrap" aria-labelledby="sobre-mi-titulo">
+      <h2 id="sobre-mi-titulo" class="section-title" data-reveal data-i18n="about.title">Sobre mí</h2>
+      <div class="about__grid" data-reveal>
+        <div class="about__text">
+          <p data-i18n="about.p1">Soy de La Plata y estudio Licenciatura en Sistemas y Analista Programador Universitario en la UNLP. Empecé programando para negocios conocidos y descubrí lo que más me gusta: entender cómo trabaja quien usa el sistema y construir algo que le simplifique el día.</p>
+          <p data-i18n="about.p2">Me ocupo de todo el ciclo, del relevamiento y el modelo de datos al deploy y el soporte, y cuido especialmente los datos del cliente: backups, migraciones sin pérdidas y nada destructivo sin confirmación.</p>
+        </div>
+        <dl class="skills">
+          <div><dt>Backend</dt><dd>Python · Django · Flask · FastAPI · SQLAlchemy · Java</dd></div>
+          <div><dt>Frontend</dt><dd>HTML · CSS · Tailwind · JavaScript · Vue.js</dd></div>
+          <div><dt data-i18n="skills.data">Datos</dt><dd>PostgreSQL · MySQL · SQLite</dd></div>
+          <div><dt data-i18n="skills.infra">Infra</dt><dd>Linux · Nginx · Gunicorn · Git · pytest</dd></div>
+          <div><dt data-i18n="langs.title">Idiomas</dt><dd data-i18n="langs.line">Español nativo · Inglés avanzado · Portugués intermedio</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact wrap" aria-labelledby="contacto-titulo">
+      <h2 id="contacto-titulo" class="section-title" data-reveal data-i18n="contact.title">Contacto</h2>
+      <p class="contact__lead" data-reveal data-i18n="contact.lead">Busco sumarme a un equipo de desarrollo como backend o full stack. Si tenés una propuesta o querés ver algún proyecto en detalle, escribime.</p>
+      <div class="contact__row" data-reveal>
+        <a class="btn btn--solid" href="mailto:jm951659@gmail.com">jm951659@gmail.com</a>
+        <button class="btn" type="button" data-copy="jm951659@gmail.com" data-i18n="contact.copy">Copiar email</button>
+      </div>
+      <ul class="contact__links">
+        <li><a href="https://www.linkedin.com/in/joaquin-martinez-7031b1362/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/JoaquinMart" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="cv/CV_Joaquin_Martinez_ES.pdf" data-cv download data-i18n="contact.cv">CV en PDF</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>© <span id="year">2026</span> Joaquín Martínez · La Plata, Argentina</p>
+    <a href="#inicio" data-i18n="foot.top">Volver arriba</a>
+  </footer>
+
+  <dialog class="viewer" id="viewer" closedby="any" aria-label="Captura ampliada">
+    <img src="" alt="" width="1440" height="900">
+    <form method="dialog"><button class="viewer__close" type="submit" data-i18n="viewer.close">Cerrar</button></form>
+  </dialog>
+</body>
+</html>
